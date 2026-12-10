@@ -3,14 +3,15 @@ PrepPulse AI — Resume Skill-Gap Analyzer & Mock Interviewer
 A full-stack career preparation web application built with Django REST Framework, React, Tailwind CSS, and Google Gemini AI. Users upload a PDF resume and paste a job description to get an instant ATS match score, skill-gap breakdown, and a tailored 5-question technical mock interview with AI grading.
 
 ## Screenshots
-1. ATS Resume Match & Skill-Gap Report
-![ATS Report](ATSMatch&Skill-gapreport.png)
+### 1. ATS Match & Skill-Gap Report
+![ATS Match Report](ATS%20Match%20&%20Skill-Gap%20report.png)
 
-2. AI Mock Interview Grading
-![Interview Report](MockInterviewEvaluationreport.png)
+### 2. AI Mock Interview Evaluation
+![Mock Interview Evaluation](Mock%20Interview%20Evaluation%20report.png)
 
-3. Scan & Interview History
-![Recent History](Recentscansandinterviews.png)
+### 3. Recent Scans & Interviews History
+![Recent Scans and Interviews](Recent%20scans%20and%20interviews.png)
+
 Core Features
 
 • PDF Resume Parsing: Extracts text cleanly from uploaded PDF resumes using PyMuPDF.
