@@ -4,7 +4,7 @@ A full-stack career preparation web application built with Django REST Framework
 
 ## Screenshots
 ### 1. ATS Match & Skill-Gap Report
-![ATS Match Report](ATS%20Match%20&%20Skill-Gap%20report.png)
+![ATS Match Report](ATS%20Match%20&%20Skill-gap%20report.png)
 
 ### 2. AI Mock Interview Evaluation
 ![Mock Interview Evaluation](Mock%20Interview%20Evaluation%20report.png)
